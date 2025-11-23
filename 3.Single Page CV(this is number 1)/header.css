@@ -1,0 +1,57 @@
+header {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+hr {
+  width: 80%;
+  margin-bottom: 15px;
+  border: 2px solid black;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+.title {
+  color: hsl(120, 29%, 51%);
+  margin-bottom: 10px;
+}
+
+h5 {
+  font-weight:400;
+}
+
+.sub-title {
+  color: rgb(65, 134, 157);
+}
+
+.education-section,
+.experience-section,
+footer {
+  margin-top: 20px;
+}
+
+section {
+  width: 100%;
+}
+
+/* Education  */
+.education-section ul {
+  margin-top: 5px;
+}
+
+/* Experience Spacing */ 
+
+.exp-one {
+  margin-bottom: 15px;
+}
+  .exp-one li, .exp-two li {
+    margin: 10px 15px;
+  }
+
+/* Footer */
+a {
+  text-decoration: none;
+  color: black;
+}
